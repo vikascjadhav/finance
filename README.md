@@ -332,3 +332,16 @@
 | Reconciliation Engine        | System comparing records across internal and external platforms.                       | - [ ] | — |
 | Corporate Actions Platform   | System processing corporate events and entitlements.                                   | - [ ] | — |
 | Reporting Platform           | System producing operational, financial and regulatory reports.                        | - [ ] | — |
+
+## 16. Investment banking vs wealth management vs asset management
+
+| Dimension | Investment banking | Wealth management | Asset management |
+| --- | --- | --- | --- |
+| Primary clients | Corporations, governments, and institutions | Individuals, families, and often high-net-worth clients | Institutional and individual investors, funds, and other asset owners |
+| Main purpose | Advise on and execute major transactions | Help clients plan, protect, and grow their financial lives | Invest client assets under an agreed mandate or strategy |
+| Typical work | Mergers and acquisitions, capital raising, underwriting, valuation, and deal execution | Financial planning, portfolio advice, retirement, tax and estate-planning coordination, and client service | Research, asset allocation, security selection, portfolio construction, trading, risk management, and performance reporting |
+| Time horizon | Usually transaction-based and finite | Ongoing, often across a client's life and family goals | Ongoing, governed by an investment mandate and review cycle |
+| Main deliverable | A completed financing, sale, acquisition, merger, or other corporate transaction | A financial plan and investment approach tailored to the client | A managed portfolio or fund designed to meet stated objectives and constraints |
+| Investment authority | Advises on a transaction; it does not normally manage the client's long-term portfolio | May be advisory or discretionary, depending on the client agreement | Usually manages assets within the authority granted by the mandate |
+
+Wealth management often includes asset management, but it has a broader personal focus. Asset management can serve individuals, but it also commonly serves pension funds, endowments, insurers, mutual funds, and other institutions. Investment banking is different because it focuses on corporate finance and capital-markets transactions rather than ongoing portfolio management.
