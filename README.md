@@ -384,3 +384,19 @@ An advice-only wealth manager can create a financial plan without managing the p
 ### Quick test
 
 If the work is mainly about **running money to a mandate**, it is asset management. If the work is mainly about **organizing a person’s or family’s financial decisions, with investments as one part**, it is wealth management. In many private-client relationships, both are present.
+
+## 18. Why firms separate investment banking, wealth management, and asset management
+
+Large financial-services firms often keep these businesses in separate divisions because each has a different client, objective, expertise, control framework, and operating model. The separation makes ownership clearer while still allowing the teams to work together when a client needs more than one service.
+
+| Reason for separation | What it means in practice | Learn more |
+| --- | --- | --- |
+| Different clients and objectives | Investment banking serves organizations completing transactions. Wealth management serves people and families. Asset management serves investors through portfolios, funds, and mandates. | [Investment banking](reference/investment-banking.md) · [Wealth management](reference/wealth-management.md) · [Asset management](reference/asset-management.md) |
+| Different specialist skills | Investment banking needs valuation, transaction structuring, capital-markets execution, and negotiation. Wealth management needs discovery, planning, advice, and client coordination. Asset management needs research, portfolio construction, trading, and risk management. | [Investment banking](reference/investment-banking.md) · [Wealth management](reference/wealth-management.md) · [Asset management](reference/asset-management.md) |
+| Different authority and controls | Asset managers work within an investment mandate. Wealth managers may be advisory or discretionary and need to understand the client’s full circumstances. Investment bankers need transaction approvals, deal teams, and capital-markets controls. | [Wealth management](reference/wealth-management.md) · [Asset management](reference/asset-management.md) |
+| Different scale and economics | Asset management can scale a pooled fund or investment strategy across many investors. Wealth management is more relationship-intensive and customized. Investment banking earns fees around individual transactions rather than managing a portfolio over time. | [Investment banking](reference/investment-banking.md) · [Wealth management](reference/wealth-management.md) · [Asset management](reference/asset-management.md) |
+| Clearer product selection and conflicts management | A wealth adviser can assess whether to use an in-house strategy, an external manager, or another solution. Separate governance helps define responsibilities and manage potential conflicts. | [Wealth management](reference/wealth-management.md) · [Asset management](reference/asset-management.md) |
+
+### How the divisions work together
+
+A wealth manager may understand a private client’s goals and arrange a suitable investment approach. An asset-management team may then run the selected portfolio, fund, or separately managed account. Investment banking may support the same client only when there is a corporate-finance need, such as raising capital or selling a business. The client agreement and the applicable regulatory framework determine each team’s authority and responsibility.
