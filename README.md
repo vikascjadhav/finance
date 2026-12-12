@@ -121,6 +121,19 @@
 | Cash Equity                    | Direct ownership or trading of equity shares.                                                  | Buying 100 shares of a company.               | - [ ] | — |
 | Physical Position              | Actual ownership or holding of an underlying asset.                                            | Holding 1,000 company shares.                 | - [ ] | — |
 | Synthetic Position             | Economic exposure created using derivatives rather than directly holding the underlying asset. | Equity exposure through a total return swap.  | - [ ] | — |
+### Capital financing
+
+Capital financing is how a business, organization, or government raises and manages money to fund operations, acquire long-term assets, or grow. It covers both the funding source and the plan for using that funding.
+
+| Type of capital or funding | Meaning | Typical use | Details |
+| --- | --- | --- | --- |
+| Equity capital | Money raised by selling an ownership stake. Investors accept business risk in return for a potential share of future value or profits; the company does not owe interest on the capital itself. | Founder funding, private-equity investment, or a public share issuance | [Capital](https://www.investopedia.com/terms/c/capital.asp) |
+| Debt capital | Borrowed money that must be repaid, usually with interest. It can allow existing owners to retain ownership, subject to the lender's terms and repayment obligations. | Bank loans, bonds, notes, and credit facilities | [Capital](https://www.investopedia.com/terms/c/capital.asp) |
+| Working capital | Funds used to support day-to-day operations and short-term obligations. | Payroll, supplier payments, inventory, and short-term bills | [Working capital finance](https://www.british-business-bank.co.uk/business-guidance/guidance-articles/finance/what-is-working-capital-finance-and-how-does-it-work) |
+| Fixed or long-term capital | Funding committed to assets or investments expected to support the organization over several years. | Machinery, factories, equipment, technology, and real estate | [Capital financing overview](https://razorpay.com/blog/business-banking/capital-financing/) |
+
+The financing choice affects ownership, repayment obligations, cash flow, risk, and the cost of capital. Businesses commonly use a mix of equity, debt, and internally generated cash rather than relying on a single source.
+
 ## 7. Prime Brokerage and Trading Operations
 
 | Term                | Meaning                                                                                                 | Example                                                         | Progress | Details |
