@@ -345,3 +345,42 @@
 | Investment authority | Advises on a transaction; it does not normally manage the client's long-term portfolio | May be advisory or discretionary, depending on the client agreement | Usually manages assets within the authority granted by the mandate |
 
 Wealth management often includes asset management, but it has a broader personal focus. Asset management can serve individuals, but it also commonly serves pension funds, endowments, insurers, mutual funds, and other institutions. Investment banking is different because it focuses on corporate finance and capital-markets transactions rather than ongoing portfolio management.
+
+## 17. Asset management vs wealth management: in-depth comparison
+
+Asset management is the discipline of investing assets within an agreed mandate, strategy, or fund objective. Wealth management is a broader relationship that uses investment management alongside planning for a person's or family's wider financial life. The two businesses often work together, and a single firm may provide both.
+
+| Dimension | Asset management | Wealth management |
+| --- | --- | --- |
+| Core question | How should this portfolio or fund be invested within its objective and constraints? | How should this client organize decisions across investments, cash, liabilities, taxes, family goals, and future needs? |
+| Typical clients | Pension funds, insurers, endowments, sovereign funds, mutual funds, family offices, and individual investors | Individuals, families, entrepreneurs, executives, and high-net-worth or ultra-high-net-worth clients |
+| Unit of service | A portfolio, separate account, pooled fund, or investment strategy | The client or family, including their financial position, goals, and connected accounts |
+| Scope | Investment research, portfolio construction, trading, risk management, and performance measurement | Financial planning, investment advice or management, cash and credit planning, tax and estate-planning coordination, and ongoing client service |
+| Starting information | Investment objective, benchmark, return target, risk limit, time horizon, liquidity needs, and investment restrictions | Personal balance sheet, income and spending, liabilities, family goals, tax position, estate intentions, risk tolerance, and investment preferences |
+| Governing document | Investment mandate, fund prospectus, investment policy, guidelines, or strategy description | Financial plan, client agreement, investment policy statement, and any advisory or discretionary mandate |
+| Investment authority | Often discretionary within the stated mandate, but may also be advisory | May be advisory, where the client approves trades, or discretionary for the investment portion of the relationship |
+| Investment implementation | Selects securities, funds, managers, asset allocation, hedges, and trading approach | Chooses or recommends an investment approach; it may use in-house asset managers, external managers, funds, or a model portfolio |
+| Personal planning | Usually outside the mandate unless the mandate explicitly includes a client-specific constraint | Central to the relationship, especially for retirement, education, philanthropy, succession, and wealth transfer |
+| Tax and estate matters | May manage tax-aware portfolios when instructed, but does not usually provide personal tax or legal advice | Coordinates tax, legal, and estate specialists around the client’s situation; the relevant licensed professional gives the formal advice |
+| Client interaction | Often periodic and investment-focused: mandate reviews, risk reports, attribution, and performance updates | Usually ongoing and relationship-led: discovery meetings, plan reviews, life-event updates, and implementation follow-up |
+| Portfolio customization | Can be highly customized in a separately managed account; pooled funds use one strategy for many investors | Typically customized around the client’s complete circumstances, even when the investments use standard funds or models |
+| Success measures | Performance relative to the mandate or benchmark, risk-adjusted return, drawdown, tracking error, and adherence to restrictions | Progress toward client goals, after-tax outcomes, liquidity resilience, implementation quality, and client understanding, alongside portfolio results |
+| Governance | Investment committee, portfolio manager, risk and compliance teams, and mandate oversight | Client, wealth adviser, investment specialist, and often tax, legal, lending, or trust professionals |
+| Main deliverables | Managed account or fund, holdings, transactions, risk and performance reports, and portfolio commentary | Financial plan, investment policy, coordinated recommendations, portfolio reporting, and ongoing review of changing goals |
+| Common fee model | Management fee on assets, fund expense ratio, or mandate-specific arrangement | Advisory fee, assets-under-management fee, planning fee, or a combination, depending on the service and jurisdiction |
+
+### Where the boundary overlaps
+
+Wealth management includes asset management when a wealth manager has discretion to run a client portfolio or selects an investment solution for that client. Asset management does not automatically include wealth management. A pension-fund manager may run a large institutional portfolio very well without advising any individual on retirement income, taxes, insurance, or estate planning.
+
+An advice-only wealth manager can create a financial plan without managing the portfolio. Conversely, an asset manager can run a separately managed account for an individual while offering little or no planning beyond the investment mandate. The service agreement, not the job title, determines the actual scope and authority.
+
+### Practical examples
+
+**Individual client:** A business owner wants to fund retirement, diversify concentrated company shares, plan for a child’s education, and arrange an estate plan. A wealth manager maps the goals, cash flows, risk capacity, and specialist needs. The investment portion may then be run by an internal or external asset manager under agreed restrictions.
+
+**Institutional client:** A pension fund appoints an asset manager to invest a fixed-income mandate against a benchmark with duration and credit-quality limits. The manager selects securities, controls risk, trades, and reports performance. The pension fund’s trustees retain responsibility for the overall funding and benefit obligations.
+
+### Quick test
+
+If the work is mainly about **running money to a mandate**, it is asset management. If the work is mainly about **organizing a person’s or family’s financial decisions, with investments as one part**, it is wealth management. In many private-client relationships, both are present.
