@@ -1,0 +1,2282 @@
+{
+  "generatedAt": "2026-12-12T09:07:37.324Z",
+  "terms": [
+    {
+      "id": "1-financial-markets-overall-classification-financial-markets",
+      "section": "1. Financial markets – overall classification",
+      "name": "Financial Markets",
+      "meaning": "Markets where financial assets are issued, traded and financed.",
+      "example": "Stock exchanges and bond markets.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-capital-markets",
+      "section": "1. Financial markets – overall classification",
+      "name": "Capital Markets",
+      "meaning": "Markets for raising and investing long-term capital.",
+      "example": "Equity and bond issuance.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-money-markets",
+      "section": "1. Financial markets – overall classification",
+      "name": "Money Markets",
+      "meaning": "Markets for short-term borrowing and lending, typically up to one year.",
+      "example": "Treasury Bills and Commercial Paper.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-derivatives-markets",
+      "section": "1. Financial markets – overall classification",
+      "name": "Derivatives Markets",
+      "meaning": "Markets for contracts whose value depends on underlying assets or rates.",
+      "example": "Futures, options and swaps.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-foreign-exchange-fx-markets",
+      "section": "1. Financial markets – overall classification",
+      "name": "Foreign Exchange (FX) Markets",
+      "meaning": "Markets for exchanging currencies.",
+      "example": "USD/INR currency trading.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-commodity-markets",
+      "section": "1. Financial markets – overall classification",
+      "name": "Commodity Markets",
+      "meaning": "Markets for trading commodities and commodity derivatives.",
+      "example": "Gold, oil and natural gas.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-primary-market",
+      "section": "1. Financial markets – overall classification",
+      "name": "Primary Market",
+      "meaning": "Market where new securities are issued.",
+      "example": "IPO or new bond issuance.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-secondary-market",
+      "section": "1. Financial markets – overall classification",
+      "name": "Secondary Market",
+      "meaning": "Market where existing securities are traded between investors.",
+      "example": "Buying listed shares.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-equity-market",
+      "section": "1. Financial markets – overall classification",
+      "name": "Equity Market",
+      "meaning": "Market for ownership securities such as shares.",
+      "example": "NSE and BSE.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-debt-market",
+      "section": "1. Financial markets – overall classification",
+      "name": "Debt Market",
+      "meaning": "Market for borrowing and lending through debt instruments.",
+      "example": "Government and corporate bonds.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-fixed-income-market",
+      "section": "1. Financial markets – overall classification",
+      "name": "Fixed Income Market",
+      "meaning": "Market for instruments that provide contractual interest or cash flows.",
+      "example": "Government bonds.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-treasury-market",
+      "section": "1. Financial markets – overall classification",
+      "name": "Treasury Market",
+      "meaning": "Market for government debt securities and related instruments.",
+      "example": "Government securities.",
+      "details": null
+    },
+    {
+      "id": "1-financial-markets-overall-classification-interbank-market",
+      "section": "1. Financial markets – overall classification",
+      "name": "Interbank Market",
+      "meaning": "Market where banks transact with one another.",
+      "example": "Short-term interbank borrowing.",
+      "details": null
+    },
+    {
+      "id": "2-money-markets-and-instruments-treasury-bills-t-bills-",
+      "section": "2. Money markets and instruments",
+      "name": "Treasury Bills (T-Bills)",
+      "meaning": "Short-term government securities issued at a discount.",
+      "example": "91-day Treasury Bill.",
+      "details": null
+    },
+    {
+      "id": "2-money-markets-and-instruments-commercial-paper-cp-",
+      "section": "2. Money markets and instruments",
+      "name": "Commercial Paper (CP)",
+      "meaning": "Short-term unsecured debt issued by eligible companies.",
+      "example": "A company raises funds through 90-day CP.",
+      "details": null
+    },
+    {
+      "id": "2-money-markets-and-instruments-certificate-of-deposit-cd-",
+      "section": "2. Money markets and instruments",
+      "name": "Certificate of Deposit (CD)",
+      "meaning": "Negotiable short-term deposit instrument issued by eligible banks.",
+      "example": "Bank issues a CD to raise funds.",
+      "details": null
+    },
+    {
+      "id": "2-money-markets-and-instruments-call-money",
+      "section": "2. Money markets and instruments",
+      "name": "Call Money",
+      "meaning": "Very short-term funds borrowed and lent, typically overnight.",
+      "example": "One bank borrows overnight from another.",
+      "details": null
+    },
+    {
+      "id": "2-money-markets-and-instruments-notice-money",
+      "section": "2. Money markets and instruments",
+      "name": "Notice Money",
+      "meaning": "Short-term interbank borrowing with a notice period.",
+      "example": "Borrowing repayable after notice.",
+      "details": null
+    },
+    {
+      "id": "2-money-markets-and-instruments-term-money",
+      "section": "2. Money markets and instruments",
+      "name": "Term Money",
+      "meaning": "Interbank borrowing for a defined period.",
+      "example": "A bank borrows for 30 days.",
+      "details": null
+    },
+    {
+      "id": "2-money-markets-and-instruments-interbank-lending",
+      "section": "2. Money markets and instruments",
+      "name": "Interbank Lending",
+      "meaning": "Lending between banks.",
+      "example": "Bank A lends surplus liquidity to Bank B.",
+      "details": null
+    },
+    {
+      "id": "2-money-markets-and-instruments-money-market-fund",
+      "section": "2. Money markets and instruments",
+      "name": "Money Market Fund",
+      "meaning": "Investment fund investing in short-term money-market instruments.",
+      "example": "Fund invests in T-Bills and CP.",
+      "details": null
+    },
+    {
+      "id": "2-money-markets-and-instruments-liquidity-management",
+      "section": "2. Money markets and instruments",
+      "name": "Liquidity Management",
+      "meaning": "Managing cash to meet immediate and future obligations.",
+      "example": "Treasury maintains sufficient liquidity.",
+      "details": null
+    },
+    {
+      "id": "2-money-markets-and-instruments-cash-management",
+      "section": "2. Money markets and instruments",
+      "name": "Cash Management",
+      "meaning": "Managing cash balances, flows and short-term funding.",
+      "example": "Bank manages daily cash requirements.",
+      "details": null
+    },
+    {
+      "id": "2-money-markets-and-instruments-cash-reinvestment",
+      "section": "2. Money markets and instruments",
+      "name": "Cash Reinvestment",
+      "meaning": "Reinvesting cash received from investments or collateral.",
+      "example": "Reinvesting cash collateral in eligible instruments.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-securities-finance",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Securities Finance",
+      "meaning": "Broad business covering securities lending, borrowing and financing transactions.",
+      "example": "A bank lends securities and provides financing.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-securities-lending",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Securities Lending",
+      "meaning": "Lending securities to another party in return for a fee and collateral.",
+      "example": "Pension fund lends shares to a broker.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-securities-borrowing",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Securities Borrowing",
+      "meaning": "Borrowing securities to meet trading or settlement requirements.",
+      "example": "Broker borrows shares to cover a short sale.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-slb",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "SLB",
+      "meaning": "Securities Lending and Borrowing.",
+      "example": "Overall securities lending activity.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-fpsl",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "FPSL",
+      "meaning": "Fully Paid Securities Lending.",
+      "example": "Client lends fully paid shares held in their investment account.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-principal-lending",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Principal Lending",
+      "meaning": "Institution lends securities as principal, taking the lender's contractual position.",
+      "example": "Bank lends securities from its own book.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-principal-borrowing",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Principal Borrowing",
+      "meaning": "Institution borrows securities as principal.",
+      "example": "Broker borrows securities to fulfill an obligation.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-agency-lending",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Agency Lending",
+      "meaning": "Intermediary arranges securities lending on behalf of an asset owner.",
+      "example": "Custodian lends shares for a pension fund.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-agent-lender",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Agent Lender",
+      "meaning": "Institution acting as an intermediary for securities lending.",
+      "example": "Custodian manages a client's lending program.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-broker-dealer",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Broker-Dealer",
+      "meaning": "Financial institution that buys and sells securities for itself or clients.",
+      "example": "Investment bank executes equity trades.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-retail-broker",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Retail Broker",
+      "meaning": "Brokerage firm serving individual investors.",
+      "example": "Retail client places a share purchase order.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-wealth-manager",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Wealth Manager",
+      "meaning": "Institution or professional managing client investments and wealth.",
+      "example": "Bank manages an HNI portfolio.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-open-loan",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Open Loan",
+      "meaning": "Securities loan without a predetermined fixed maturity date.",
+      "example": "Loan remains open until returned or recalled.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-term-loan",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Term Loan",
+      "meaning": "Securities loan with a defined maturity date.",
+      "example": "Borrowing securities for 30 days.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-recall",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Recall",
+      "meaning": "Request by lender for the return of securities.",
+      "example": "Lender needs shares for a corporate action.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-return",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Return",
+      "meaning": "Borrower returns securities to the lender.",
+      "example": "Borrowed shares are delivered back.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-locate",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Locate",
+      "meaning": "Process of identifying securities available to borrow before short selling.",
+      "example": "Broker finds shares available for a short sale.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-borrow-request",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Borrow Request",
+      "meaning": "Request to borrow a specific security and quantity.",
+      "example": "Request for 50,000 shares.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-lending-fee",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Lending Fee",
+      "meaning": "Fee earned by lending securities.",
+      "example": "Lender earns a fee for lending hard-to-borrow shares.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-borrow-fee",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Borrow Fee",
+      "meaning": "Fee paid by borrower to borrow securities.",
+      "example": "Short seller pays borrowing costs.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-utilization",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Utilization",
+      "meaning": "Percentage of lendable inventory currently on loan.",
+      "example": "80,000 lent out of 100,000 available = 80%.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-borrow-demand",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Borrow Demand",
+      "meaning": "Demand for borrowing a particular security.",
+      "example": "High demand for a scarce stock.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-securities-on-loan",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Securities on Loan",
+      "meaning": "Securities currently lent to borrowers.",
+      "example": "50,000 shares are on loan.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-securities-borrowed",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Securities Borrowed",
+      "meaning": "Securities received through borrowing transactions.",
+      "example": "Broker borrows 20,000 shares.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-inventory",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Inventory",
+      "meaning": "Securities held or sourced for potential lending or financing.",
+      "example": "Lending desk manages available stock.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-availability",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Availability",
+      "meaning": "Quantity eligible and available to lend at a given time.",
+      "example": "30,000 shares are available.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-manufactured-payment",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Manufactured Payment",
+      "meaning": "Payment made by borrower to lender to compensate for distributions on lent securities.",
+      "example": "Borrower compensates lender for a dividend.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-corporate-actions",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Corporate Actions",
+      "meaning": "Events affecting securities or their holders.",
+      "example": "Dividends, splits and rights issues.",
+      "details": null
+    },
+    {
+      "id": "3-securities-finance-and-securities-lending-close-out",
+      "section": "3. Securities Finance and Securities Lending",
+      "name": "Close-out",
+      "meaning": "Process of closing a transaction or exposure, particularly following default or termination.",
+      "example": "Counterparty exposure is closed following default.",
+      "details": null
+    },
+    {
+      "id": "4-repo-and-reverse-repo-repo",
+      "section": "4. Repo and Reverse Repo",
+      "name": "Repo",
+      "meaning": "Sale of securities with an agreement to repurchase them later. Economically, a secured borrowing for the cash borrower.",
+      "example": "Bank raises cash against government bonds.",
+      "details": null
+    },
+    {
+      "id": "4-repo-and-reverse-repo-reverse-repo",
+      "section": "4. Repo and Reverse Repo",
+      "name": "Reverse Repo",
+      "meaning": "Cash provider's side of a repo transaction. Economically, secured lending.",
+      "example": "Bank lends cash and receives government securities.",
+      "details": null
+    },
+    {
+      "id": "4-repo-and-reverse-repo-repurchase-agreement",
+      "section": "4. Repo and Reverse Repo",
+      "name": "Repurchase Agreement",
+      "meaning": "Another name for a repo transaction.",
+      "example": "Two institutions enter into an overnight repo.",
+      "details": null
+    },
+    {
+      "id": "4-repo-and-reverse-repo-repo-rate",
+      "section": "4. Repo and Reverse Repo",
+      "name": "Repo Rate",
+      "meaning": "Interest rate applicable to the repo financing.",
+      "example": "Bank borrows at an agreed repo rate.",
+      "details": null
+    },
+    {
+      "id": "4-repo-and-reverse-repo-repo-tenor",
+      "section": "4. Repo and Reverse Repo",
+      "name": "Repo Tenor",
+      "meaning": "Duration of the repo transaction.",
+      "example": "Overnight, seven days or longer.",
+      "details": null
+    },
+    {
+      "id": "4-repo-and-reverse-repo-repo-collateral",
+      "section": "4. Repo and Reverse Repo",
+      "name": "Repo Collateral",
+      "meaning": "Securities provided to secure repo financing.",
+      "example": "Government bonds.",
+      "details": null
+    },
+    {
+      "id": "4-repo-and-reverse-repo-haircut",
+      "section": "4. Repo and Reverse Repo",
+      "name": "Haircut",
+      "meaning": "Reduction applied to collateral value to protect the cash provider.",
+      "example": "₹100 collateral value supports ₹95 financing.",
+      "details": null
+    },
+    {
+      "id": "4-repo-and-reverse-repo-general-collateral-gc-",
+      "section": "4. Repo and Reverse Repo",
+      "name": "General Collateral (GC)",
+      "meaning": "Securities accepted broadly as collateral, rather than a specific hard-to-source security.",
+      "example": "Standard government bonds.",
+      "details": null
+    },
+    {
+      "id": "4-repo-and-reverse-repo-special-repo",
+      "section": "4. Repo and Reverse Repo",
+      "name": "Special Repo",
+      "meaning": "Repo involving a specific security that is in high demand.",
+      "example": "A particular government bond is scarce.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-derivative",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Derivative",
+      "meaning": "Contract whose value depends on an underlying asset or variable.",
+      "example": "Option on an equity share.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-forward-contract",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Forward Contract",
+      "meaning": "Customized agreement to buy or sell an asset at a future date at an agreed price.",
+      "example": "Agree to exchange USD for INR in three months.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-futures-contract",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Futures Contract",
+      "meaning": "Standardized exchange-traded agreement to buy or sell an asset in the future.",
+      "example": "Nifty futures.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-options",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Options",
+      "meaning": "Contract giving the buyer the right, but not the obligation, to buy or sell an asset.",
+      "example": "Call option on a stock.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-call-option",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Call Option",
+      "meaning": "Right to buy an underlying asset at a specified strike price.",
+      "example": "Right to buy a stock at ₹1,000.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-put-option",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Put Option",
+      "meaning": "Right to sell an underlying asset at a specified strike price.",
+      "example": "Right to sell a stock at ₹900.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-swap",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Swap",
+      "meaning": "Agreement between two parties to exchange cash flows.",
+      "example": "Exchange fixed interest payments for floating payments.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-interest-rate-swap-irs-",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Interest Rate Swap (IRS)",
+      "meaning": "Exchange of fixed and floating interest-rate cash flows.",
+      "example": "Company swaps floating-rate exposure for fixed-rate exposure.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-currency-swap",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Currency Swap",
+      "meaning": "Exchange of cash flows denominated in different currencies.",
+      "example": "USD cash flows exchanged for EUR cash flows.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-cross-currency-swap",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Cross-Currency Swap",
+      "meaning": "Swap involving different currencies, typically exchanging principal and interest cash flows.",
+      "example": "USD principal exchanged for EUR principal.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-equity-swap",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Equity Swap",
+      "meaning": "Contract exchanging equity-related returns for another payment stream.",
+      "example": "Equity index return exchanged for a floating interest rate.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-total-return-swap-trs-",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Total Return Swap (TRS)",
+      "meaning": "Contract where one party transfers the total economic return of an asset to another party.",
+      "example": "Bank receives the return on an equity portfolio and pays a financing rate.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-otc",
+      "section": "5. Derivatives and financial contracts",
+      "name": "OTC",
+      "meaning": "Over-the-Counter; privately negotiated transactions rather than exchange-traded transactions.",
+      "example": "Customized interest-rate swap.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-underlying-asset",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Underlying Asset",
+      "meaning": "Asset or reference variable on which a derivative is based.",
+      "example": "Stock, currency or interest rate.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-notional-amount",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Notional Amount",
+      "meaning": "Reference amount used to calculate derivative payments.",
+      "example": "₹10 crore notional for an interest-rate swap.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-strike-price",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Strike Price",
+      "meaning": "Pre-agreed price at which an option can be exercised.",
+      "example": "Call option strike of ₹1,000.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-maturity",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Maturity",
+      "meaning": "Date when a financial contract expires or becomes due.",
+      "example": "A derivative matures after one year.",
+      "details": null
+    },
+    {
+      "id": "5-derivatives-and-financial-contracts-hedging",
+      "section": "5. Derivatives and financial contracts",
+      "name": "Hedging",
+      "meaning": "Using financial instruments to reduce risk exposure.",
+      "example": "Currency forward to hedge USD receivables.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-equity",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Equity",
+      "meaning": "Ownership interest in a company.",
+      "example": "Shares of a listed company.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-common-stock",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Common Stock",
+      "meaning": "Ordinary ownership shares in a corporation.",
+      "example": "Common equity shares.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-preferred-stock",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Preferred Stock",
+      "meaning": "Shares with preferential dividend or liquidation rights.",
+      "example": "Preference shares.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-bond",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Bond",
+      "meaning": "Debt instrument issued by a government or corporation.",
+      "example": "Corporate bond.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-government-securities-g-secs-",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Government Securities (G-Secs)",
+      "meaning": "Debt securities issued by the government.",
+      "example": "Indian government bond.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-corporate-bond",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Corporate Bond",
+      "meaning": "Debt instrument issued by a company.",
+      "example": "Company raises funds through a bond issue.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-ipo",
+      "section": "6. Capital market instruments and investment products",
+      "name": "IPO",
+      "meaning": "Initial Public Offering; first public issuance of shares by a company.",
+      "example": "Company lists on NSE.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-bond-issuance",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Bond Issuance",
+      "meaning": "Process of issuing debt securities to raise funds.",
+      "example": "Company issues ₹500 crore of bonds.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-dividend",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Dividend",
+      "meaning": "Distribution of profits to shareholders.",
+      "example": "Company pays ₹10 per share.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-coupon",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Coupon",
+      "meaning": "Interest payment associated with a bond.",
+      "example": "Bond pays a 7% annual coupon.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-yield",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Yield",
+      "meaning": "Return generated by an investment, usually expressed as a percentage.",
+      "example": "Bond yield is 7.5%.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-market-capitalization",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Market Capitalization",
+      "meaning": "Total market value of a company's outstanding equity.",
+      "example": "Share price multiplied by shares outstanding.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-portfolio",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Portfolio",
+      "meaning": "Collection of investments held by an investor.",
+      "example": "Equity, debt and cash investments.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-asset-allocation",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Asset Allocation",
+      "meaning": "Distribution of investments among asset classes.",
+      "example": "60% equity and 40% debt.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-cash-equity",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Cash Equity",
+      "meaning": "Direct ownership or trading of equity shares.",
+      "example": "Buying 100 shares of a company.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-physical-position",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Physical Position",
+      "meaning": "Actual ownership or holding of an underlying asset.",
+      "example": "Holding 1,000 company shares.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-synthetic-position",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Synthetic Position",
+      "meaning": "Economic exposure created using derivatives rather than directly holding the underlying asset.",
+      "example": "Equity exposure through a total return swap.",
+      "details": null
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-equity-capital",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Equity capital",
+      "meaning": "Money raised by selling an ownership stake. Investors accept business risk in return for a potential share of future value or profits; the company does not owe interest on the capital itself.",
+      "example": "",
+      "details": {
+        "label": "Capital",
+        "href": "https://www.investopedia.com/terms/c/capital.asp"
+      }
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-debt-capital",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Debt capital",
+      "meaning": "Borrowed money that must be repaid, usually with interest. It can allow existing owners to retain ownership, subject to the lender's terms and repayment obligations.",
+      "example": "",
+      "details": {
+        "label": "Capital",
+        "href": "https://www.investopedia.com/terms/c/capital.asp"
+      }
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-working-capital",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Working capital",
+      "meaning": "Funds used to support day-to-day operations and short-term obligations.",
+      "example": "",
+      "details": {
+        "label": "Working capital finance",
+        "href": "https://www.british-business-bank.co.uk/business-guidance/guidance-articles/finance/what-is-working-capital-finance-and-how-does-it-work"
+      }
+    },
+    {
+      "id": "6-capital-market-instruments-and-investment-products-fixed-or-long-term-capital",
+      "section": "6. Capital market instruments and investment products",
+      "name": "Fixed or long-term capital",
+      "meaning": "Funding committed to assets or investments expected to support the organization over several years.",
+      "example": "",
+      "details": {
+        "label": "Capital financing overview",
+        "href": "https://razorpay.com/blog/business-banking/capital-financing/"
+      }
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-prime-brokerage",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Prime Brokerage",
+      "meaning": "Services provided by investment banks to institutional investors and hedge funds.",
+      "example": "Financing, custody, securities lending and trade execution.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-prime-broker",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Prime Broker",
+      "meaning": "Bank providing prime brokerage services.",
+      "example": "Investment bank serves a hedge fund.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-short-selling",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Short Selling",
+      "meaning": "Selling securities that the seller does not own, generally after borrowing or arranging to borrow them.",
+      "example": "Borrow shares and sell them in anticipation of a price decline.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-long-position",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Long Position",
+      "meaning": "Economic exposure to an asset benefiting from an increase in its price.",
+      "example": "Buying 1,000 shares.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-short-position",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Short Position",
+      "meaning": "Economic exposure benefiting from a decrease in an asset's price.",
+      "example": "Short selling 1,000 shares.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-market-making",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Market Making",
+      "meaning": "Providing buy and sell quotes to facilitate market liquidity.",
+      "example": "Dealer quotes bid and offer prices.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-arbitrage",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Arbitrage",
+      "meaning": "Seeking to profit from price differences between related markets or instruments.",
+      "example": "Exploiting a price difference across exchanges.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-trade-execution",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Trade Execution",
+      "meaning": "Completing a buy or sell transaction.",
+      "example": "Broker executes a client order.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-trade-capture",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Trade Capture",
+      "meaning": "Recording executed trade details in a system.",
+      "example": "Recording security, price, quantity and counterparty.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-trade-lifecycle",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Trade Lifecycle",
+      "meaning": "Complete journey of a trade from execution through settlement and subsequent servicing.",
+      "example": "Execution → confirmation → clearing → settlement.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-order-management",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Order Management",
+      "meaning": "Managing client or trading orders.",
+      "example": "Order Management System (OMS).",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-position-management",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Position Management",
+      "meaning": "Tracking financial exposures and holdings.",
+      "example": "Monitoring net equity positions.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-valuation",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Valuation",
+      "meaning": "Determining the financial value of an asset or position.",
+      "example": "Calculating the market value of a bond.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-p-l",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "P&L",
+      "meaning": "Profit and Loss; financial gain or loss.",
+      "example": "Daily trading P&L of ₹5 lakh.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-hedging",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Hedging",
+      "meaning": "Reducing unwanted market exposure.",
+      "example": "Hedging equity risk with futures.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-risk-limits",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Risk Limits",
+      "meaning": "Defined boundaries on financial exposure or trading activity.",
+      "example": "Maximum permitted counterparty exposure.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-financing",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Financing",
+      "meaning": "Providing funding to support trading or investment activities.",
+      "example": "Financing a hedge fund's long positions.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-margin-lending",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Margin Lending",
+      "meaning": "Lending money to clients against securities or portfolio collateral.",
+      "example": "Investor borrows against equity holdings.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-billing",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Billing",
+      "meaning": "Calculating and charging fees for financial services.",
+      "example": "Monthly securities lending fee calculation.",
+      "details": null
+    },
+    {
+      "id": "7-prime-brokerage-and-trading-operations-revenue",
+      "section": "7. Prime Brokerage and Trading Operations",
+      "name": "Revenue",
+      "meaning": "Income earned from financial activities.",
+      "example": "Securities lending fee revenue.",
+      "details": null
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-books-and-records",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Books and Records",
+      "meaning": "Official accounting and operational records of financial activities.",
+      "example": "Records of transactions, balances and positions.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-book-of-record",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Book of Record",
+      "meaning": "Authoritative system or ledger maintaining a particular set of financial records.",
+      "example": "Position Book of Record.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-system-of-record-sor-",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "System of Record (SoR)",
+      "meaning": "System designated as the authoritative source for particular data.",
+      "example": "Custody system maintains official holdings.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-ledger",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Ledger",
+      "meaning": "Structured record of financial transactions and balances.",
+      "example": "Cash ledger.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-prime-brokerage-ledger",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Prime Brokerage Ledger",
+      "meaning": "Records financial transactions and balances associated with prime brokerage services.",
+      "example": "Tracking financing and securities positions.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-balance",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Balance",
+      "meaning": "Amount of cash or securities recorded for an account or entity.",
+      "example": "Cash balance of ₹10 lakh.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-position",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Position",
+      "meaning": "Quantity or exposure associated with a particular financial instrument.",
+      "example": "Long position of 10,000 shares.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-holdings",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Holdings",
+      "meaning": "Assets actually held in an investment or custody account.",
+      "example": "Client holds 500 shares.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-inventory-management",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Inventory Management",
+      "meaning": "Managing securities available for financing, lending or trading.",
+      "example": "Monitoring available securities inventory.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-available-balance",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Available Balance",
+      "meaning": "Quantity or amount currently available after relevant restrictions.",
+      "example": "300 unrestricted shares.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-reserved-quantity",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Reserved Quantity",
+      "meaning": "Quantity earmarked for a specific transaction or obligation.",
+      "example": "100 shares reserved for settlement.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-encumbered-assets",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Encumbered Assets",
+      "meaning": "Assets pledged, restricted or otherwise committed and not freely available.",
+      "example": "Shares pledged against a loan.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-unencumbered-assets",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Unencumbered Assets",
+      "meaning": "Assets not currently pledged or restricted.",
+      "example": "Shares available for potential lending.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-reconciliation",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Reconciliation",
+      "meaning": "Comparing records across systems or institutions to identify discrepancies.",
+      "example": "Comparing internal positions with custodian records.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-break",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Break",
+      "meaning": "Difference between two records or balances.",
+      "example": "Internal system shows 1,000 shares while custodian shows 990.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-data-lineage",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Data Lineage",
+      "meaning": "Traceability of data from its original source through transformations and consumption.",
+      "example": "Tracking a position from custody data to reporting.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-position-aggregation",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Position Aggregation",
+      "meaning": "Combining positions across accounts, instruments or business units.",
+      "example": "Consolidating positions across client portfolios.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-corporate-action-processing",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Corporate Action Processing",
+      "meaning": "Updating records and processing entitlements arising from corporate actions.",
+      "example": "Updating share quantities after a stock split.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-reporting",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Reporting",
+      "meaning": "Producing operational, regulatory and financial information.",
+      "example": "Daily securities lending report.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-concept",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Concept",
+      "meaning": "What it tells you",
+      "example": "Progress",
+      "details": null
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "------------",
+      "meaning": "----------------------------------------------",
+      "example": ":---:",
+      "details": null
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-holdings",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Holdings",
+      "meaning": "What assets are held.",
+      "example": "- [ ]",
+      "details": null
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-position",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Position",
+      "meaning": "What exposure exists.",
+      "example": "- [ ]",
+      "details": null
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-balance",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Balance",
+      "meaning": "What quantity or monetary amount is recorded.",
+      "example": "- [ ]",
+      "details": null
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-inventory",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Inventory",
+      "meaning": "What securities are managed for potential use.",
+      "example": "- [ ]",
+      "details": null
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-availability",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Availability",
+      "meaning": "What can actually be used or lent.",
+      "example": "- [ ]",
+      "details": null
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-encumbrance",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Encumbrance",
+      "meaning": "What assets are already committed.",
+      "example": "- [ ]",
+      "details": null
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-utilization",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Utilization",
+      "meaning": "How much lendable inventory is being used.",
+      "example": "- [ ]",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-clearing",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Clearing",
+      "meaning": "Process of determining obligations between trading parties, including calculation of net obligations.",
+      "example": "Clearing house calculates settlement obligations.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-settlement",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Settlement",
+      "meaning": "Final exchange of securities and cash.",
+      "example": "Buyer receives shares and seller receives payment.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-clearing-house",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Clearing House",
+      "meaning": "Institution that facilitates clearing and may act as central counterparty.",
+      "example": "Clearing corporation.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-ccp",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "CCP",
+      "meaning": "Central Counterparty; interposes itself between counterparties to eligible transactions.",
+      "example": "CCP becomes buyer to every seller and seller to every buyer.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-dvp",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "DVP",
+      "meaning": "Delivery versus Payment; securities delivery and payment are linked.",
+      "example": "Securities delivered against corresponding cash payment.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-netting",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Netting",
+      "meaning": "Combining multiple obligations to calculate a net amount.",
+      "example": "Ten obligations consolidated into one net payment.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-gross-settlement",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Gross Settlement",
+      "meaning": "Settlement of transactions individually rather than on a net basis.",
+      "example": "Each trade settles separately.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-settlement-obligation",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Settlement Obligation",
+      "meaning": "Requirement to deliver securities or cash.",
+      "example": "Seller must deliver 1,000 shares.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-settlement-failure",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Settlement Failure",
+      "meaning": "Failure to complete a settlement obligation as expected.",
+      "example": "Securities are not delivered on settlement date.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-confirmation",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Confirmation",
+      "meaning": "Formal agreement of transaction details between counterparties.",
+      "example": "Both parties confirm quantity, price and maturity.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-affirmation",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Affirmation",
+      "meaning": "Agreement that trade details are correct and ready for settlement processing.",
+      "example": "Institutional client affirms broker trade details.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-matching",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Matching",
+      "meaning": "Comparing trade details between counterparties or systems.",
+      "example": "Matching quantity and price.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-custodian",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Custodian",
+      "meaning": "Institution safeguarding financial assets and providing related services.",
+      "example": "Bank holds client securities in custody.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-custody",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Custody",
+      "meaning": "Safekeeping and administration of financial assets.",
+      "example": "Maintaining client securities accounts.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-corporate-actions",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Corporate Actions",
+      "meaning": "Events that affect securities or shareholder entitlements.",
+      "example": "Dividends, rights issues and stock splits.",
+      "details": null
+    },
+    {
+      "id": "9-clearing-settlement-and-post-trade-processing-reconciliation-break",
+      "section": "9. Clearing, Settlement and Post-Trade Processing",
+      "name": "Reconciliation Break",
+      "meaning": "Difference identified during reconciliation.",
+      "example": "Settlement system and ledger disagree on quantity.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-collateral",
+      "section": "10. Collateral and Margin Management",
+      "name": "Collateral",
+      "meaning": "Asset provided to secure an obligation.",
+      "example": "Government securities provided against a loan.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-cash-collateral",
+      "section": "10. Collateral and Margin Management",
+      "name": "Cash Collateral",
+      "meaning": "Cash provided as security.",
+      "example": "Borrower provides cash against securities borrowed.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-non-cash-collateral",
+      "section": "10. Collateral and Margin Management",
+      "name": "Non-Cash Collateral",
+      "meaning": "Non-cash assets provided as security.",
+      "example": "Government bonds.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-collateral-management",
+      "section": "10. Collateral and Margin Management",
+      "name": "Collateral Management",
+      "meaning": "Managing collateral eligibility, valuation, allocation and movements.",
+      "example": "Monitoring collateral against securities loans.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-margin",
+      "section": "10. Collateral and Margin Management",
+      "name": "Margin",
+      "meaning": "Funds or eligible assets required to cover financial exposure.",
+      "example": "Derivatives counterparty posts margin.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-initial-margin",
+      "section": "10. Collateral and Margin Management",
+      "name": "Initial Margin",
+      "meaning": "Collateral collected to cover potential future exposure during a close-out period.",
+      "example": "Initial margin posted to a CCP.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-variation-margin",
+      "section": "10. Collateral and Margin Management",
+      "name": "Variation Margin",
+      "meaning": "Collateral exchanged to cover changes in current exposure.",
+      "example": "Daily margin payment following market movements.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-haircut",
+      "section": "10. Collateral and Margin Management",
+      "name": "Haircut",
+      "meaning": "Discount applied to collateral market value.",
+      "example": "₹100 collateral valued at ₹95 after a 5% haircut.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-margin-call",
+      "section": "10. Collateral and Margin Management",
+      "name": "Margin Call",
+      "meaning": "Request for additional collateral when existing coverage is insufficient.",
+      "example": "Client must provide additional securities.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-mark-to-market-mtm-",
+      "section": "10. Collateral and Margin Management",
+      "name": "Mark-to-Market (MTM)",
+      "meaning": "Revaluing a financial position using current market prices.",
+      "example": "Daily valuation of a derivatives portfolio.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-collateral-valuation",
+      "section": "10. Collateral and Margin Management",
+      "name": "Collateral Valuation",
+      "meaning": "Calculating the market value of collateral assets.",
+      "example": "Valuing pledged government bonds.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-collateral-eligibility",
+      "section": "10. Collateral and Margin Management",
+      "name": "Collateral Eligibility",
+      "meaning": "Rules determining which assets can be accepted as collateral.",
+      "example": "Certain government bonds qualify.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-collateral-substitution",
+      "section": "10. Collateral and Margin Management",
+      "name": "Collateral Substitution",
+      "meaning": "Replacing existing collateral with other eligible assets.",
+      "example": "Replacing one bond with another.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-collateral-coverage",
+      "section": "10. Collateral and Margin Management",
+      "name": "Collateral Coverage",
+      "meaning": "Extent to which collateral secures the underlying exposure.",
+      "example": "₹110 collateral against ₹100 exposure.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-exposure",
+      "section": "10. Collateral and Margin Management",
+      "name": "Exposure",
+      "meaning": "Amount potentially at risk from a counterparty or market position.",
+      "example": "Outstanding counterparty exposure of ₹50 lakh.",
+      "details": null
+    },
+    {
+      "id": "10-collateral-and-margin-management-wrong-way-risk",
+      "section": "10. Collateral and Margin Management",
+      "name": "Wrong-Way Risk",
+      "meaning": "Risk that exposure increases when the value of collateral or counterparty creditworthiness deteriorates.",
+      "example": "Counterparty's shares are pledged as collateral for its own debt.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-lombard-loan",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Lombard Loan",
+      "meaning": "Loan secured against financial assets such as shares, bonds or investment funds.",
+      "example": "HNI borrows ₹50 lakh against an investment portfolio.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-lombard-lending",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Lombard Lending",
+      "meaning": "Business of providing loans against eligible financial assets.",
+      "example": "Private bank offers portfolio-backed financing.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-pledge",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Pledge",
+      "meaning": "Providing assets as security for a loan.",
+      "example": "Client pledges shares.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-pledged-assets",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Pledged Assets",
+      "meaning": "Assets provided as collateral.",
+      "example": "Equity shares pledged to a bank.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-eligible-collateral",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Eligible Collateral",
+      "meaning": "Assets accepted by the lender as security.",
+      "example": "Approved listed shares and bonds.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-loan-to-value-ltv-",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Loan-to-Value (LTV)",
+      "meaning": "Ratio of loan amount to collateral value.",
+      "example": "₹50 lakh loan against ₹1 crore collateral = 50% LTV.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-lending-limit",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Lending Limit",
+      "meaning": "Maximum borrowing permitted against eligible collateral.",
+      "example": "Bank permits borrowing up to 60% of eligible collateral value.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-collateral-valuation",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Collateral Valuation",
+      "meaning": "Assessing current value of pledged assets.",
+      "example": "Revaluing shares daily.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-haircut",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Haircut",
+      "meaning": "Discount applied to collateral value when determining lending capacity.",
+      "example": "₹100 share value receives ₹70 lending value.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-collateral-coverage-ratio",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Collateral Coverage Ratio",
+      "meaning": "Relationship between collateral value and outstanding loan.",
+      "example": "₹120 collateral against ₹100 loan = 120%.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-benchmark-rate",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Benchmark Rate",
+      "meaning": "Reference interest rate used in loan pricing.",
+      "example": "Loan priced against a benchmark rate.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-spread",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Spread",
+      "meaning": "Additional margin charged over the benchmark rate.",
+      "example": "Benchmark rate + 2%.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-interest-rate",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Interest Rate",
+      "meaning": "Cost of borrowing expressed as a percentage.",
+      "example": "Loan carries a 9% annual interest rate.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-spread-amount",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Spread Amount",
+      "meaning": "Monetary amount representing the spread component over a specified period and principal.",
+      "example": "Additional ₹20,000 interest attributable to a 2% annual spread on ₹10 lakh for one year.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-margin-call",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Margin Call",
+      "meaning": "Request for more collateral or repayment when coverage falls below requirements.",
+      "example": "Share prices fall and the bank requests additional collateral.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-liquidation",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Liquidation",
+      "meaning": "Selling collateral to recover outstanding loan exposure.",
+      "example": "Bank sells pledged securities after contractual default procedures.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-collateral-concentration",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Collateral Concentration",
+      "meaning": "Risk arising from excessive exposure to one collateral asset or issuer.",
+      "example": "Portfolio heavily concentrated in one company's shares.",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-component",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Component",
+      "meaning": "Rate",
+      "example": "Progress",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "-------------------",
+      "meaning": "----",
+      "example": ":---:",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-benchmark",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Benchmark",
+      "meaning": "7%",
+      "example": "- [ ]",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-bank-spread",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Bank spread",
+      "meaning": "2%",
+      "example": "- [ ]",
+      "details": null
+    },
+    {
+      "id": "11-lombard-lending-and-wealth-financing-total-interest-rate",
+      "section": "11. Lombard Lending and Wealth Financing",
+      "name": "Total interest rate",
+      "meaning": "9%",
+      "example": "- [ ]",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-wealth-management",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Wealth Management",
+      "meaning": "Integrated financial services for managing client wealth.",
+      "example": "Bank manages an HNI's investment portfolio.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-investment-advisory",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Investment Advisory",
+      "meaning": "Providing investment recommendations and guidance.",
+      "example": "Advisor recommends portfolio allocation.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-advisory-services",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Advisory Services",
+      "meaning": "Services involving investment guidance, financial planning and related advice.",
+      "example": "Advisor reviews a client's portfolio.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-discretionary-portfolio-management",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Discretionary Portfolio Management",
+      "meaning": "Manager makes investment decisions within an agreed mandate.",
+      "example": "Portfolio manager executes trades without obtaining approval for each trade.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-non-discretionary-advisory",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Non-Discretionary Advisory",
+      "meaning": "Advisor recommends investments, but client makes the final decision.",
+      "example": "Client approves every investment.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-portfolio-management",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Portfolio Management",
+      "meaning": "Managing investment assets to achieve defined financial objectives.",
+      "example": "Managing equity and fixed-income investments.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-trust",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Trust",
+      "meaning": "Legal arrangement under which assets are held by a trustee for beneficiaries.",
+      "example": "Family trust.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-trust-services",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Trust Services",
+      "meaning": "Services involving the establishment and administration of trusts.",
+      "example": "Bank administers trust assets.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-trust-company",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Trust Company",
+      "meaning": "Organization providing regulated trust services.",
+      "example": "Financial institution acting as a corporate trustee.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-trustee",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Trustee",
+      "meaning": "Individual or entity legally responsible for administering trust assets.",
+      "example": "Bank acts as trustee.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-beneficiary",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Beneficiary",
+      "meaning": "Person entitled to benefit from assets held in a trust.",
+      "example": "Child receives distributions from a family trust.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-settlor",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Settlor",
+      "meaning": "Person who establishes a trust and transfers assets into it.",
+      "example": "Parent establishes a family trust.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-fiduciary",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Fiduciary",
+      "meaning": "Person or institution with duties to act in another party's interests.",
+      "example": "Trustee has fiduciary responsibilities.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-trust-administration",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Trust Administration",
+      "meaning": "Operational and legal management of trust arrangements.",
+      "example": "Managing distributions and trust records.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-securities-dealing",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Securities Dealing",
+      "meaning": "Buying and selling securities for clients or as principal, depending on authorization and business model.",
+      "example": "Executing equity orders.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-brokerage",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Brokerage",
+      "meaning": "Facilitating securities transactions, generally for a fee or commission.",
+      "example": "Broker executes stock trades.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-custody-services",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Custody Services",
+      "meaning": "Safekeeping and administration of financial assets.",
+      "example": "Bank safeguards client securities.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-private-banking",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Private Banking",
+      "meaning": "Banking and financial services for high-net-worth clients.",
+      "example": "Customized lending and wealth services.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-hni",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "HNI",
+      "meaning": "High-Net-Worth Individual.",
+      "example": "Client with substantial investable assets.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-uhni",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "UHNI",
+      "meaning": "Ultra-High-Net-Worth Individual.",
+      "example": "Client with very substantial wealth.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-suitability",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Suitability",
+      "meaning": "Assessing whether an investment is appropriate for a particular client.",
+      "example": "Evaluating risk tolerance before recommending a product.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-risk-profiling",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Risk Profiling",
+      "meaning": "Assessing a client's capacity and willingness to take investment risk.",
+      "example": "Conservative, moderate or aggressive profile.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-asset-allocation",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Asset Allocation",
+      "meaning": "Dividing investments across asset classes.",
+      "example": "60% equity, 30% debt, 10% cash.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-investment-mandate",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Investment Mandate",
+      "meaning": "Document defining how a portfolio may be managed.",
+      "example": "Equity mandate with specified restrictions.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-aum",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "AUM",
+      "meaning": "Assets Under Management.",
+      "example": "Bank manages ₹10,000 crore for clients.",
+      "details": null
+    },
+    {
+      "id": "12-wealth-management-advisory-and-trust-investment-objective",
+      "section": "12. Wealth Management, Advisory and Trust",
+      "name": "Investment Objective",
+      "meaning": "Financial goal that an investment portfolio aims to achieve.",
+      "example": "Capital preservation or long-term growth.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-bid-price",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Bid Price",
+      "meaning": "Price a buyer is willing to pay.",
+      "example": "Buyer bids ₹100.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-offer-price-ask-price",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Offer Price / Ask Price",
+      "meaning": "Price a seller is willing to accept.",
+      "example": "Seller offers ₹102.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-bid-offer-spread",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Bid-Offer Spread",
+      "meaning": "Difference between offer and bid prices.",
+      "example": "₹102 − ₹100 = ₹2.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-interest-rate-spread",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Interest Rate Spread",
+      "meaning": "Difference between two interest rates.",
+      "example": "Lending rate 9%, benchmark 7%, spread 2%.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-credit-spread",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Credit Spread",
+      "meaning": "Additional yield demanded for taking credit risk over a benchmark.",
+      "example": "Corporate bond yields 8%, government bond yields 6%.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-lending-spread",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Lending Spread",
+      "meaning": "Additional rate charged over a reference rate by a lender.",
+      "example": "Benchmark + 2%.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-borrowing-cost",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Borrowing Cost",
+      "meaning": "Total cost of borrowing funds or securities.",
+      "example": "Interest plus applicable fees.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-rebate-rate",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Rebate Rate",
+      "meaning": "Rate paid to the securities borrower in certain cash-collateralized lending arrangements.",
+      "example": "Borrower receives a rebate on cash collateral.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-benchmark-rate",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Benchmark Rate",
+      "meaning": "Reference rate used to calculate interest.",
+      "example": "SOFR or another applicable benchmark.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-sofr",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "SOFR",
+      "meaning": "Secured Overnight Financing Rate, a US dollar reference rate.",
+      "example": "Used in USD floating-rate loans and derivatives.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-spread-amount",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Spread Amount",
+      "meaning": "Monetary value of the spread component over a defined principal and period.",
+      "example": "2% on ₹10 lakh for one year = ₹20,000.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-gross-revenue",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Gross Revenue",
+      "meaning": "Revenue before applicable expenses.",
+      "example": "Gross securities lending fees.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-net-revenue",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Net Revenue",
+      "meaning": "Revenue after applicable costs or deductions.",
+      "example": "Revenue remaining after agent and other fees.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-revenue-sharing",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Revenue Sharing",
+      "meaning": "Distribution of revenue between participating parties.",
+      "example": "Agent lender and beneficial owner share lending revenue.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-commission",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Commission",
+      "meaning": "Fee charged for facilitating a transaction or service.",
+      "example": "Brokerage commission.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-management-fee",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Management Fee",
+      "meaning": "Fee charged for managing investments or portfolios.",
+      "example": "Annual percentage of AUM.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-financing-rate",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Financing Rate",
+      "meaning": "Rate charged for providing financing.",
+      "example": "Prime brokerage financing charge.",
+      "details": null
+    },
+    {
+      "id": "13-pricing-spreads-rates-and-revenue-accrued-interest",
+      "section": "13. Pricing, Spreads, Rates and Revenue",
+      "name": "Accrued Interest",
+      "meaning": "Interest accumulated but not yet paid.",
+      "example": "Bond interest accrued since the previous coupon date.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-market-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Market Risk",
+      "meaning": "Risk of loss due to market price movements.",
+      "example": "Equity prices decline.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-credit-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Credit Risk",
+      "meaning": "Risk that a counterparty fails to meet financial obligations.",
+      "example": "Borrower defaults.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-counterparty-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Counterparty Risk",
+      "meaning": "Risk arising from the possibility that the other party fails to perform.",
+      "example": "Counterparty fails to return borrowed securities.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-default-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Default Risk",
+      "meaning": "Risk that an obligor fails to make required payments or perform obligations.",
+      "example": "Bond issuer defaults.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-liquidity-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Liquidity Risk",
+      "meaning": "Risk of being unable to sell an asset or obtain funds when required.",
+      "example": "Difficult to liquidate an illiquid bond.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-funding-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Funding Risk",
+      "meaning": "Risk of being unable to obtain funding at acceptable terms.",
+      "example": "Bank cannot roll over short-term borrowing.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-concentration-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Concentration Risk",
+      "meaning": "Risk arising from excessive exposure to one issuer, sector or counterparty.",
+      "example": "Large exposure to a single stock.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-operational-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Operational Risk",
+      "meaning": "Risk arising from failed processes, systems or human error.",
+      "example": "Incorrect trade booking.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-model-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Model Risk",
+      "meaning": "Risk arising from incorrect assumptions, design or implementation of financial models.",
+      "example": "Incorrect derivatives valuation model.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-valuation-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Valuation Risk",
+      "meaning": "Risk that an asset or position is incorrectly valued.",
+      "example": "Incorrect price used for an illiquid security.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-gap-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Gap Risk",
+      "meaning": "Risk of sudden price movement that bypasses expected incremental changes.",
+      "example": "Security price falls sharply overnight.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-financing-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Financing Risk",
+      "meaning": "Risk associated with the availability and cost of financing.",
+      "example": "Financing costs increase unexpectedly.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-margin-risk",
+      "section": "14. Financial Risk Management",
+      "name": "Margin Risk",
+      "meaning": "Risk arising from insufficient margin to cover exposure.",
+      "example": "Collateral value drops below requirements.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-stress-testing",
+      "section": "14. Financial Risk Management",
+      "name": "Stress Testing",
+      "meaning": "Evaluating potential losses under extreme but plausible scenarios.",
+      "example": "Simulating a 20% equity market decline.",
+      "details": null
+    },
+    {
+      "id": "14-financial-risk-management-scenario-analysis",
+      "section": "14. Financial Risk Management",
+      "name": "Scenario Analysis",
+      "meaning": "Evaluating portfolio performance under different hypothetical conditions.",
+      "example": "Simulating interest rates rising by 2%.",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-datalend",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "DataLend",
+      "meaning": "Securities finance market data and analytics platform.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-spire",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "SPIRE",
+      "meaning": "Securities finance technology platform name discussed in your earlier vocabulary work.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-i-star",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "I-STAR",
+      "meaning": "Securities finance technology platform name discussed earlier.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-global-one",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "Global One",
+      "meaning": "FIS securities finance platform.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-fis",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "FIS",
+      "meaning": "Financial technology provider serving banking and financial markets.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-trade-capture-system",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "Trade Capture System",
+      "meaning": "System recording executed financial transactions.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-position-management-system",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "Position Management System",
+      "meaning": "System maintaining positions and exposures.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-inventory-management-system",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "Inventory Management System",
+      "meaning": "System managing securities inventory and availability.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-collateral-management-system",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "Collateral Management System",
+      "meaning": "System managing collateral allocation, valuation and movements.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-billing-engine",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "Billing Engine",
+      "meaning": "System calculating fees, charges and revenue.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-books-and-records-platform",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "Books and Records Platform",
+      "meaning": "System maintaining authoritative financial records.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-reconciliation-engine",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "Reconciliation Engine",
+      "meaning": "System comparing records across internal and external platforms.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-corporate-actions-platform",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "Corporate Actions Platform",
+      "meaning": "System processing corporate events and entitlements.",
+      "example": "",
+      "details": null
+    },
+    {
+      "id": "15-financial-technology-and-operational-platforms-reporting-platform",
+      "section": "15. Financial Technology and Operational Platforms",
+      "name": "Reporting Platform",
+      "meaning": "System producing operational, financial and regulatory reports.",
+      "example": "",
+      "details": null
+    }
+  ]
+}

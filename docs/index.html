@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Search the Financial Markets and Wealth Management vocabulary.">
+    <title>Finance vocabulary</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="hero">
+      <div class="shell">
+        <p class="eyebrow">Financial markets · wealth management</p>
+        <h1>Know the term. See the context.</h1>
+        <p class="lede">A searchable reference for markets, products, operations, risk, and wealth management.</p>
+        <label class="search" for="search-input">
+          <span class="sr-only">Search the glossary</span>
+          <input id="search-input" type="search" placeholder="Search terms, definitions, or examples…" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+      </div>
+    </header>
+
+    <main class="shell content">
+      <section class="toolbar" aria-label="Glossary filters">
+        <div>
+          <p id="result-count" class="result-count" aria-live="polite">Loading terms…</p>
+          <p class="hint">Filter by topic or search across the full glossary.</p>
+        </div>
+        <label class="select-label" for="section-filter">
+          Topic
+          <select id="section-filter">
+            <option value="">All topics</option>
+          </select>
+        </label>
+      </section>
+
+      <section id="term-list" class="term-grid" aria-live="polite"></section>
+      <p id="empty-state" class="empty-state" hidden>No terms match that search. Try a different phrase or clear the topic filter.</p>
+    </main>
+
+    <template id="term-template">
+      <article class="term-card">
+        <p class="term-section"></p>
+        <h2 class="term-name"></h2>
+        <p class="term-meaning"></p>
+        <p class="term-example"></p>
+        <a class="term-details" hidden>Read more</a>
+      </article>
+    </template>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
+
