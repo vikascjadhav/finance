@@ -526,5 +526,4 @@ A few distinctions about this compilation:
 4. I have kept DataLend, SPIRE, I-STAR and Global One as platform names, not financial instruments.
 5. The definitions are educational; specific regulatory and contractual meanings can differ by jurisdiction and product.
 
-**My recommendation:** Treat this as your master financial-services glossary. Keep the business-domain classification intact rather than learning 150+ terms alphabetically. Understanding how the concepts connect is more valuable than memorizing isolated definitions.
-
+Learn by domain rather than alphabetically. The grouping reflects how financial-services businesses connect.
