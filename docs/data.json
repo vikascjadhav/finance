@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:07:37.324Z",
+  "generatedAt": "2026-12-13T10:04:12.553Z",
   "terms": [
     {
       "id": "1-financial-markets-overall-classification-financial-markets",
@@ -987,6 +987,17 @@
       "name": "Books and Records",
       "meaning": "Official accounting and operational records of financial activities.",
       "example": "Records of transactions, balances and positions.",
+      "details": {
+        "label": "Guide",
+        "href": "reference/books-and-records.md"
+      }
+    },
+    {
+      "id": "8-books-and-records-positions-and-inventory-management-trade",
+      "section": "8. Books and Records, Positions and Inventory Management",
+      "name": "Trade",
+      "meaning": "Agreement between counterparties covering the economic terms of a transaction.",
+      "example": "Purchase of 1,000 shares at an agreed price.",
       "details": {
         "label": "Guide",
         "href": "reference/books-and-records.md"
