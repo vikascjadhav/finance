@@ -3,8 +3,8 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const readme = readFileSync(resolve(root, "README.md"), "utf8").replace(/\r\n/g, "\n");
-const lines = readme.split("\n");
+const glossary = readFileSync(resolve(root, "GLOSSARY.md"), "utf8").replace(/\r\n/g, "\n");
+const lines = glossary.split("\n");
 const terms = [];
 let section = "General";
 
